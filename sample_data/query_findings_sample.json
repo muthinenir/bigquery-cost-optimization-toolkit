@@ -1,0 +1,32 @@
+[
+  {
+    "job_id": "bquxjob_1a2b3c4d_018f7e2a1234",
+    "user_email": "bi-service@analytics-prod.iam.gserviceaccount.com",
+    "project_id": "analytics-prod",
+    "query": "SELECT * FROM `analytics-prod.warehouse.events` WHERE user_id = 12345",
+    "gb_scanned": 1228.8,
+    "estimated_cost_usd": 7.50,
+    "creation_time": "2026-06-10T06:00:12Z",
+    "scanned_at": "2026-06-11T06:00:00Z"
+  },
+  {
+    "job_id": "bquxjob_5e6f7g8h_018f7e2a5678",
+    "user_email": "etl-pipeline@analytics-prod.iam.gserviceaccount.com",
+    "project_id": "analytics-staging",
+    "query": "SELECT * FROM `analytics-staging.raw.clickstream` t1 JOIN `analytics-staging.raw.sessions` t2 ON t1.session_id = t2.session_id",
+    "gb_scanned": 845.2,
+    "estimated_cost_usd": 5.16,
+    "creation_time": "2026-06-10T13:42:55Z",
+    "scanned_at": "2026-06-11T06:00:00Z"
+  },
+  {
+    "job_id": "bquxjob_9i0j1k2l_018f7e2a9999",
+    "user_email": "data-scientist@analytics-prod.iam.gserviceaccount.com",
+    "project_id": "ml-experiments",
+    "query": "SELECT * FROM `ml-experiments.features.user_features`",
+    "gb_scanned": 312.4,
+    "estimated_cost_usd": 1.91,
+    "creation_time": "2026-06-10T18:05:31Z",
+    "scanned_at": "2026-06-11T06:00:00Z"
+  }
+]

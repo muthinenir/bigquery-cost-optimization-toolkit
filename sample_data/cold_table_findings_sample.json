@@ -1,0 +1,29 @@
+[
+  {
+    "dataset_id": "archive",
+    "table_name": "legacy_user_events_2022",
+    "size_gb": 4820.5,
+    "last_modified": "2025-09-12T00:00:00Z",
+    "estimated_monthly_savings_usd": 48.21,
+    "recommendation": "Move to long-term storage / archive to GCS",
+    "scanned_at": "2026-06-08T07:00:00Z"
+  },
+  {
+    "dataset_id": "raw",
+    "table_name": "deprecated_pageviews",
+    "size_gb": 1290.3,
+    "last_modified": "2025-11-02T00:00:00Z",
+    "estimated_monthly_savings_usd": 12.90,
+    "recommendation": "Move to long-term storage / archive to GCS",
+    "scanned_at": "2026-06-08T07:00:00Z"
+  },
+  {
+    "dataset_id": "staging",
+    "table_name": "old_experiment_results",
+    "size_gb": 305.7,
+    "last_modified": "2025-12-20T00:00:00Z",
+    "estimated_monthly_savings_usd": 3.06,
+    "recommendation": "Move to long-term storage / archive to GCS",
+    "scanned_at": "2026-06-08T07:00:00Z"
+  }
+]

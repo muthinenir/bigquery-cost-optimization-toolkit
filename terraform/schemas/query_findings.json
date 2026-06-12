@@ -1,0 +1,10 @@
+[
+  {"name": "job_id", "type": "STRING", "mode": "REQUIRED"},
+  {"name": "user_email", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "project_id", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "query", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "gb_scanned", "type": "FLOAT64", "mode": "NULLABLE"},
+  {"name": "estimated_cost_usd", "type": "FLOAT64", "mode": "NULLABLE"},
+  {"name": "creation_time", "type": "TIMESTAMP", "mode": "NULLABLE"},
+  {"name": "scanned_at", "type": "TIMESTAMP", "mode": "NULLABLE"}
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "dataset_id": "warehouse",
+    "table_id": "events",
+    "column_name": "event_date",
+    "usage_count": 142,
+    "recommendation": "PARTITION candidate",
+    "generated_at": "2026-06-08T06:00:00Z"
+  },
+  {
+    "dataset_id": "warehouse",
+    "table_id": "events",
+    "column_name": "user_id",
+    "usage_count": 98,
+    "recommendation": "CLUSTERING candidate",
+    "generated_at": "2026-06-08T06:00:00Z"
+  },
+  {
+    "dataset_id": "raw",
+    "table_id": "clickstream",
+    "column_name": "created_at",
+    "usage_count": 76,
+    "recommendation": "PARTITION candidate",
+    "generated_at": "2026-06-08T06:00:00Z"
+  },
+  {
+    "dataset_id": "raw",
+    "table_id": "sessions",
+    "column_name": "session_id",
+    "usage_count": 51,
+    "recommendation": "CLUSTERING candidate",
+    "generated_at": "2026-06-08T06:00:00Z"
+  }
+]

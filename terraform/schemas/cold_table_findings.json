@@ -1,0 +1,9 @@
+[
+  {"name": "dataset_id", "type": "STRING", "mode": "REQUIRED"},
+  {"name": "table_name", "type": "STRING", "mode": "REQUIRED"},
+  {"name": "size_gb", "type": "FLOAT64", "mode": "NULLABLE"},
+  {"name": "last_modified", "type": "TIMESTAMP", "mode": "NULLABLE"},
+  {"name": "estimated_monthly_savings_usd", "type": "FLOAT64", "mode": "NULLABLE"},
+  {"name": "recommendation", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "scanned_at", "type": "TIMESTAMP", "mode": "NULLABLE"}
+]
